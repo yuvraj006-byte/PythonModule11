@@ -23,7 +23,7 @@ class Book(Publication):
 
 
 Publications = []
-Publications.append(Book("Donald Duck", "Magazine", "Chief Editor Aki Hyyppä", None))
+Publications.append(Book("Donald Duck", "Magazine", "Chief Editor Aki Hyyppä", "Not Mentioned"))
 Publications.append(Book("Compartment No. 6", "Book", "Author Rosa Liksom", 192))
 
 
